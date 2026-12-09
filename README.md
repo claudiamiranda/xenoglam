@@ -24,7 +24,7 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-To put it online, turn on **GitHub Pages** (Settings → Pages → Deploy from branch → `main` / root). It will then be live at `https://claudiamiranda.github.io/second-skin/` with the camera working.
+It's live at **https://xenoglam.ghostmeat.xyz**, served by GitHub Pages from `main` with the custom domain set in the `CNAME` file. The camera needs HTTPS, so keep **Enforce HTTPS** on under Settings → Pages.
 
 ## How it works
 
