@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Second Skin</title>
+<title>Xenoglam</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -70,7 +70,7 @@ button:focus-visible,.btn:focus-within,input:focus-visible{outline:2px solid #b4
 </head>
 <body>
 <header class="band top">
-  <h1>Second Skin</h1>
+  <h1>Xenoglam</h1>
   <p>Sci-fi makeup and masks that add something to a face rather than correct it. No smoothing, no slimming.</p>
 </header>
 <main class="band">
@@ -318,7 +318,7 @@ function addClip(blob,lookName,poster,sound){
   const url=URL.createObjectURL(blob),ext=blob.type.includes('mp4')?'mp4':'webm',stamp=new Date().toISOString().slice(0,19).replace(/[:T]/g,'-');
   const fig=document.createElement('div');fig.className='clip';
   const v=document.createElement('video');v.src=url;v.poster=poster;v.preload='metadata';v.controls=true;v.playsInline=true;v.loop=true;v.muted=!sound;v.setAttribute('aria-label','Clip: '+lookName);
-  const a=document.createElement('a');a.className='btn ghost';a.href=url;a.download=`second-skin-${lookName.toLowerCase().replace(/\s+/g,'-')}-${stamp}.${ext}`;a.textContent='Download';
+  const a=document.createElement('a');a.className='btn ghost';a.href=url;a.download=`xenoglam-${lookName.toLowerCase().replace(/\s+/g,'-')}-${stamp}.${ext}`;a.textContent='Download';
   a.addEventListener('click',e=>{if(!dl)return;e.preventDefault();dl.save({filename:a.download,data:blob}).catch(err=>{if(err&&err.code==='declined')return;say(err&&err.code==='host_unavailable'?'This app can’t save files. Open the page in a browser to download clips.':'The clip couldn’t be saved here.')})});
   // On phones, offer the system share sheet: on iPhone its "Save Video" puts the clip straight into Photos.
   const file=new File([blob],a.download,{type:ext==='mp4'?'video/mp4':'video/webm'});

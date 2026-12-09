@@ -1,4 +1,4 @@
-# Second Skin
+# Xenoglam
 
 Sci-fi makeup and masks for the face, in the browser. Every look adds something on top of the face; none of them smooth, slim or reshape it.
 
